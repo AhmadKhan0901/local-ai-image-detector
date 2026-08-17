@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Processing Engine</title>
+</head>
+<body>
+    <!-- Hidden canvas for reading image pixels later -->
+    <canvas id="imageCanvas"></canvas>
+
+    <!-- 1. Load the core ONNX engine locally (filename must match exactly) -->
+    <script src="ort.min.js"></script>
+
+    <!-- 2. Load your custom inference logic -->
+    <script type="module" src="offscreen.js"></script>
+</body>
+</html>
